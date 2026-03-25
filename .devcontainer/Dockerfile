@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM mcr.microsoft.com/devcontainers/base:ubuntu-24.04
+FROM gitpod/workspace-base:2026-02-12-23-06-03
 
 # Add Go to PATH for all users
 ENV PATH="/usr/local/go/bin:${PATH}"

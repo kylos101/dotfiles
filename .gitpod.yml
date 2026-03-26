@@ -1,1 +1,2 @@
-image: kyleatgitpod/private_test:base
+image:
+  file: .gitpod/Dockerfile

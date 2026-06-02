@@ -1,4 +1,15 @@
 tasks:
+  always-fail:
+    name: Always Fail
+    description: Intentional failing task for prebuild validation
+    command: |
+      echo "This task is expected to fail"
+      exit 1
+    triggeredBy:
+      - manual
+      - prebuild
+    prebuildRequiresSuccess: true
+
   setup-dotfiles:
     name: Setup Dotfiles
     description: Create symlink to make dotfiles available in expected location and link .bash_aliases

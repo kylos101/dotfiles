@@ -8,7 +8,6 @@ tasks:
     triggeredBy:
       - manual
       - prebuild
-    prebuildRequiresSuccess: true
 
   setup-dotfiles:
     name: Setup Dotfiles
